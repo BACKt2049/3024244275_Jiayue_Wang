@@ -1,0 +1,97 @@
+# 文件整理系统配置文件
+
+# LLM配置
+[llm]
+model = "kimi-k2-0905-preview"
+base_url = "https://api.moonshot.cn/v1"
+api_key = "sk-uACU3YzOLpJjWdbiSQtm2pMSpp6vE9CFUwdHywQek8ph71xt"
+max_tokens = 4096
+temperature = 0.1
+api_type = "openai"
+api_version = ""
+
+# 文件整理配置
+[file_organizer]
+# 默认整理策略
+default_strategy = "smart"
+
+# 是否默认创建备份
+default_backup = true
+
+# 默认预览模式
+default_dry_run = false
+
+# 文件大小限制（MB）
+max_file_size_mb = 1000
+
+# 最小文件大小（字节）
+min_file_size_bytes = 1024
+
+# 清理配置
+[cleanup]
+# 清理临时文件
+clean_temp_files = true
+
+# 清理空文件
+clean_empty_files = true
+
+# 清理重复文件
+clean_duplicates = true
+
+# 清理旧文件（天数）
+clean_old_files_days = 30
+
+# 清理大文件（MB）
+clean_large_files_mb = 100
+
+# 分类规则
+[classification]
+# 自定义文件类型映射
+[classification.custom_types]
+"开发文件" = ["py", "js", "html", "css", "java", "cpp", "c", "php", "rb", "go"]
+"设计文件" = ["psd", "ai", "sketch", "figma", "xd"]
+"办公文档" = ["doc", "docx", "xls", "xlsx", "ppt", "pptx", "pdf"]
+"媒体文件" = ["mp4", "avi", "mkv", "mp3", "wav", "jpg", "png", "gif"]
+
+# 目录结构模板
+[classification.directory_templates]
+smart = [
+    "文档/工作文档",
+    "文档/个人文档",
+    "媒体/图片",
+    "媒体/视频",
+    "媒体/音频",
+    "程序/代码",
+    "程序/可执行文件",
+    "压缩包",
+    "其他"
+]
+
+by_type = [
+    "图片",
+    "视频",
+    "音频",
+    "文档",
+    "表格",
+    "演示",
+    "代码",
+    "可执行文件",
+    "压缩包",
+    "字体",
+    "其他"
+]
+
+by_date = [
+    "2024/01",
+    "2024/02",
+    "2024/03",
+    # ... 根据实际日期动态生成
+]
+
+# 日志配置
+[logging]
+level = "INFO"
+format = "{time:YYYY-MM-DD HH:mm:ss} | {level} | {message}"
+file = "file_organizer.log"
+max_size = "10MB"
+retention = "7 days"

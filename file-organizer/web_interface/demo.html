@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI智能文件整理系统 - 功能演示</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .demo-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .demo-section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .demo-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #333;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .demo-subtitle {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .demo-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .demo-step {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .demo-step:hover {
+            transform: translateY(-5px);
+        }
+
+        .demo-step-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+
+        .demo-step-icon i {
+            font-size: 2rem;
+            color: white;
+        }
+
+        .demo-step h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .demo-step p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .demo-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .demo-feature {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .demo-feature h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .demo-feature i {
+            color: #667eea;
+            font-size: 1.5rem;
+        }
+
+        .demo-feature ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .demo-feature li {
+            padding: 0.5rem 0;
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .demo-feature li::before {
+            content: '✓';
+            color: #28a745;
+            font-weight: bold;
+        }
+
+        .demo-actions {
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .demo-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin: 0 1rem;
+        }
+
+        .demo-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+
+        .demo-code {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1rem;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+            border-left: 4px solid #667eea;
+        }
+
+        .demo-highlight {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="demo-container">
+        <h1 class="demo-title">
+            <span class="demo-highlight">AI智能文件整理系统</span>
+            <br>功能演示
+        </h1>
+
+        <!-- 系统介绍 -->
+        <div class="demo-section">
+            <h2 class="demo-subtitle">🎯 系统介绍</h2>
+            <p>AI智能文件整理系统是一个基于大语言模型的智能文件管理系统，能够通过自然语言交互理解用户需求，并自动执行文件整理任务。系统采用AI工具调用架构，让AI能够直接调用各种文件处理工具，实现真正的智能化文件整理。
+            </p>
+        </div>
+
+        <!-- 工作流程 -->
+        <div class="demo-section">
+            <h2 class="demo-subtitle">🔄 工作流程</h2>
+            <div class="demo-steps">
+                <div class="demo-step">
+                    <div class="demo-step-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>1. 自然语言交互</h3>
+                    <p>用户用自然语言描述文件整理需求，AI理解并分析用户意图</p>
+                </div>
+                <div class="demo-step">
+                    <div class="demo-step-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>2. AI智能分析</h3>
+                    <p>AI分析文件特征，选择最合适的分类策略和整理方案</p>
+                </div>
+                <div class="demo-step">
+                    <div class="demo-step-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>3. 自动执行整理</h3>
+                    <p>AI自主选择工具，按计划执行文件整理操作</p>
+                </div>
+                <div class="demo-step">
+                    <div class="demo-step-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>4. 生成详细报告</h3>
+                    <p>生成完整的整理报告，包含操作统计和效果评估</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 核心功能 -->
+        <div class="demo-section">
+            <h2 class="demo-subtitle">✨ 核心功能</h2>
+            <div class="demo-features">
+                <div class="demo-feature">
+                    <h3><i class="fas fa-comments"></i>AI对话模式</h3>
+                    <p>用自然语言与AI交互，像聊天一样整理文件</p>
+                    <ul>
+                        <li>智能理解用户需求</li>
+                        <li>实时对话反馈</li>
+                        <li>上下文感知</li>
+                        <li>多轮对话支持</li>
+                    </ul>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-tools"></i>AI工具调用</h3>
+                    <p>AI自主选择工具，完成复杂的文件整理任务</p>
+                    <ul>
+                        <li>智能工具选择</li>
+                        <li>工具链组合</li>
+                        <li>并行处理</li>
+                        <li>错误恢复</li>
+                    </ul>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-search"></i>智能文件分析</h3>
+                    <p>深度分析文件特征，制定最佳整理策略</p>
+                    <ul>
+                        <li>文件类型识别</li>
+                        <li>内容分析</li>
+                        <li>重复文件检测</li>
+                        <li>使用频率统计</li>
+                    </ul>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-folder-open"></i>多种分类策略</h3>
+                    <p>支持多种文件分类方式，满足不同需求</p>
+                    <ul>
+                        <li>按文件类型分类</li>
+                        <li>按创建时间分类</li>
+                        <li>按文件大小分类</li>
+                        <li>按使用频率分类</li>
+                    </ul>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-shield-alt"></i>安全备份机制</h3>
+                    <p>操作前自动备份，确保文件安全</p>
+                    <ul>
+                        <li>自动备份</li>
+                        <li>预览模式</li>
+                        <li>回滚功能</li>
+                        <li>版本控制</li>
+                    </ul>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-chart-line"></i>详细报告生成</h3>
+                    <p>生成完整的整理报告和统计信息</p>
+                    <ul>
+                        <li>操作统计</li>
+                        <li>效果评估</li>
+                        <li>改进建议</li>
+                        <li>可视化图表</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 使用示例 -->
+        <div class="demo-section">
+            <h2 class="demo-subtitle">💡 使用示例</h2>
+            <div class="demo-features">
+                <div class="demo-feature">
+                    <h3><i class="fas fa-desktop"></i>桌面整理</h3>
+                    <p>整理桌面上的散乱文件</p>
+                    <div class="demo-code">
+                        "智能整理 C:\Users\Username\Desktop"
+                    </div>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-download"></i>下载文件夹整理</h3>
+                    <p>整理下载文件夹中的文件</p>
+                    <div class="demo-code">
+                        "按类型整理下载文件夹"
+                    </div>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-images"></i>照片整理</h3>
+                    <p>按时间或主题整理照片</p>
+                    <div class="demo-code">
+                        "按时间整理我的照片文件夹"
+                    </div>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-file-alt"></i>文档整理</h3>
+                    <p>按项目或类型整理文档</p>
+                    <div class="demo-code">
+                        "按项目分类整理工作文档"
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 技术特点 -->
+        <div class="demo-section">
+            <h2 class="demo-subtitle">🔧 技术特点</h2>
+            <div class="demo-features">
+                <div class="demo-feature">
+                    <h3><i class="fas fa-robot"></i>AI智能化</h3>
+                    <ul>
+                        <li>大语言模型集成</li>
+                        <li>自然语言理解</li>
+                        <li>智能决策</li>
+                        <li>上下文感知</li>
+                    </ul>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-cogs"></i>架构设计</h3>
+                    <ul>
+                        <li>模块化设计</li>
+                        <li>异步执行</li>
+                        <li>错误处理</li>
+                        <li>可扩展性</li>
+                    </ul>
+                </div>
+                <div class="demo-feature">
+                    <h3><i class="fas fa-user-friends"></i>用户体验</h3>
+                    <ul>
+                        <li>自然语言交互</li>
+                        <li>智能提示</li>
+                        <li>预览模式</li>
+                        <li>详细报告</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 开始使用 -->
+        <div class="demo-section">
+            <h2 class="demo-subtitle">🚀 开始使用</h2>
+            <p>现在就开始体验AI智能文件整理系统吧！</p>
+            <div class="demo-actions">
+                <a href="index.html" class="demo-btn">
+                    <i class="fas fa-play"></i>
+                    开始使用
+                </a>
+                <a href="index.html#features" class="demo-btn">
+                    <i class="fas fa-info-circle"></i>
+                    了解更多
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 添加一些交互效果
+        document.addEventListener('DOMContentLoaded', function () {
+            // 为演示步骤添加动画
+            const steps = document.querySelectorAll('.demo-step');
+            steps.forEach((step, index) => {
+                step.style.animationDelay = `${index * 0.2}s`;
+                step.style.animation = 'fadeInUp 0.6s ease-out';
+            });
+
+            // 为功能卡片添加悬停效果
+            const features = document.querySelectorAll('.demo-feature');
+            features.forEach(feature => {
+                feature.addEventListener('mouseenter', function () {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                feature.addEventListener('mouseleave', function () {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

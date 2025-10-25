@@ -1,0 +1,993 @@
+{
+  "timestamp": "2025-10-26T01:29:49.751797",
+  "target_path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings",
+  "analysis_result": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings",
+    "total_files": 43,
+    "total_directories": 9,
+    "total_size": 33518298,
+    "total_size_mb": 31.97,
+    "file_types": {
+      "text": 23,
+      "image": 6,
+      "application": 4,
+      "document": 9,
+      "unknown": 1
+    },
+    "date_distribution": {
+      "2025-10-26": 43
+    },
+    "files": [
+      {
+        "name": "10.8对ai-agent大创代码的学习.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\10.8对ai-agent大创代码的学习.md",
+        "size": 11664,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-08",
+        "accessed_date": "2025-10-26",
+        "hash": "bbfd10832c73ce36ee22336799198eef",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "1760752296962.png",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\1760752296962.png",
+        "size": 229072,
+        "type": "image",
+        "mime_type": "image/png",
+        "extension": ".png",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-18",
+        "accessed_date": "2025-10-26",
+        "hash": "080ac5ce10c08a5f750f82d8d92e9482",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "3024244275-PA2-王嘉悦.zip",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\3024244275-PA2-王嘉悦.zip",
+        "size": 5551869,
+        "type": "application",
+        "mime_type": "application/x-zip-compressed",
+        "extension": ".zip",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-21",
+        "accessed_date": "2025-10-26",
+        "hash": "258dc20354146b04ef05d4608fd8b7ee",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "7.22会议摘要.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\7.22会议摘要.md",
+        "size": 3729,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-07-22",
+        "accessed_date": "2025-10-26",
+        "hash": "3be5e1b3730e5d957be989782ddd6022",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "7.22会议摘要.pdf",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\7.22会议摘要.pdf",
+        "size": 362322,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "extension": ".pdf",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-07-22",
+        "accessed_date": "2025-10-26",
+        "hash": "6fc9945cbb3d67cfd67e23a3a4fe2a8d",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "9-12车.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\9-12车.md",
+        "size": 310,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-12",
+        "accessed_date": "2025-10-26",
+        "hash": "c01c4a095d66105a91dcde6a26ae16ae",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "9.29交流.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\9.29交流.md",
+        "size": 1681,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-30",
+        "accessed_date": "2025-10-26",
+        "hash": "a9662e8a05bc95339927c22766e95a5c",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "9.29交流.pdf",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\9.29交流.pdf",
+        "size": 170445,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "extension": ".pdf",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-30",
+        "accessed_date": "2025-10-26",
+        "hash": "c2e1f05cc6fefc12dbc08bd11fb9d408",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "chatbot-help.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\chatbot-help.md",
+        "size": 4752,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-13",
+        "accessed_date": "2025-10-26",
+        "hash": "80d4981fa7dce655981db6ab05069eaa",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "chatbot-help.pdf",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\chatbot-help.pdf",
+        "size": 1076331,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "extension": ".pdf",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-13",
+        "accessed_date": "2025-10-26",
+        "hash": "16dcea41af664211cb0a6db4e847cde1",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "chatbot.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\chatbot.md",
+        "size": 9033,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-13",
+        "accessed_date": "2025-10-26",
+        "hash": "78667d7a1651c7333636b335959129e3",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "chatbot2.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\chatbot2.md",
+        "size": 2173,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-13",
+        "accessed_date": "2025-10-26",
+        "hash": "a1747a42c4b9d3b557bc6fb088f98dad",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "click.gif",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\click.gif",
+        "size": 1410387,
+        "type": "image",
+        "mime_type": "image/gif",
+        "extension": ".gif",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-25",
+        "accessed_date": "2025-10-26",
+        "hash": "facb10dd5088a292953c4aeb7701e123",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "normal1.gif",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\normal1.gif",
+        "size": 1735227,
+        "type": "image",
+        "mime_type": "image/gif",
+        "extension": ".gif",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-25",
+        "accessed_date": "2025-10-26",
+        "hash": "57a6dc9884e0120b82b31ce58d91952b",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "R-C (3).jpg",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\R-C (3).jpg",
+        "size": 52144,
+        "type": "image",
+        "mime_type": "image/jpeg",
+        "extension": ".jpg",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-26",
+        "accessed_date": "2025-10-26",
+        "hash": "0699c78a095682debfc01312483af9a8",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "week1代码分析.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\week1代码分析.md",
+        "size": 9388,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-26",
+        "accessed_date": "2025-10-26",
+        "hash": "957ffc4e0bb8deaf0d1246a27433140d",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "week1学习计划.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\week1学习计划.md",
+        "size": 8173,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "01790d5149ec883495e3dc42d802a2ff",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "上一次追钱的一点经验.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\上一次追钱的一点经验.md",
+        "size": 2252,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-11",
+        "accessed_date": "2025-10-26",
+        "hash": "42288b173c2e53209382bd7ea0677dcb",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "作者：肖峰.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\作者：肖峰.md",
+        "size": 50549,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-07-21",
+        "accessed_date": "2025-10-26",
+        "hash": "e58a982ad1543e78f8938a682eb770e3",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "国庆前任务梳理.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\国庆前任务梳理.md",
+        "size": 557,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-29",
+        "accessed_date": "2025-10-26",
+        "hash": "0188af4db4d6947c573c48a8b8721657",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "学习计划表.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\学习计划表.md",
+        "size": 4478,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-22",
+        "accessed_date": "2025-10-26",
+        "hash": "19294eba18f1b23d09dd77f6c325c1a2",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "微信图片_20250909140512_113_13.png",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\微信图片_20250909140512_113_13.png",
+        "size": 216175,
+        "type": "image",
+        "mime_type": "image/png",
+        "extension": ".png",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-09",
+        "accessed_date": "2025-10-26",
+        "hash": "bcb3f722cc90001c2d27d428fc68ac99",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "微信图片_20250926122405_1034_14.png",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\微信图片_20250926122405_1034_14.png",
+        "size": 3553939,
+        "type": "image",
+        "mime_type": "image/png",
+        "extension": ".png",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-26",
+        "accessed_date": "2025-10-26",
+        "hash": "f1b6f55931c7f8e648759467dc54acdb",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "数据结构试验1报告.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\数据结构试验1报告.md",
+        "size": 14357,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-16",
+        "accessed_date": "2025-10-26",
+        "hash": "a6172c99312dd758dd668abd8f4bbdd8",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "智算”一站式“21天打卡接龙.xlsx",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\智算”一站式“21天打卡接龙.xlsx",
+        "size": 169545,
+        "type": "application",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "extension": ".xlsx",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-08",
+        "accessed_date": "2025-10-26",
+        "hash": "ac34fc3f9e858b442ebb52f0cdfa4e6f",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "校赛二审申报书(1).docx",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\校赛二审申报书(1).docx",
+        "size": 27701,
+        "type": "application",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "extension": ".docx",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-24",
+        "accessed_date": "2025-10-26",
+        "hash": "f0514f60b398c7592d01104c6f2e085b",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "第一章 大模型前置基础知识.pdf",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\第一章 大模型前置基础知识.pdf",
+        "size": 2892849,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "extension": ".pdf",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-07-22",
+        "accessed_date": "2025-10-26",
+        "hash": "efe9247ca4929ff17ab601bd49ec0155",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "群众的建议.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\群众的建议.md",
+        "size": 2889,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-12",
+        "accessed_date": "2025-10-26",
+        "hash": "6f939a93459d20f2379221d26f817806",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "英语作业.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\英语作业.md",
+        "size": 2237,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-18",
+        "accessed_date": "2025-10-26",
+        "hash": "284a1130e4a44ca96c799bf848808acc",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "英语作业.pdf",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\英语作业.pdf",
+        "size": 49125,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "extension": ".pdf",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-18",
+        "accessed_date": "2025-10-26",
+        "hash": "dc2b190128705259c73456b81c2e113f",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "购物清单.xlsx",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\购物清单.xlsx",
+        "size": 158348,
+        "type": "application",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "extension": ".xlsx",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "1cdc7d6c090a292f929711bcda968415",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "闪粉的车.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\闪粉的车.md",
+        "size": 17,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-10-12",
+        "accessed_date": "2025-10-26",
+        "hash": "bf5e3287e47a703796b1345a7cf03f6e",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "gailv_part_4.pdf",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\gailv_part_4.pdf",
+        "size": 4331058,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "extension": ".pdf",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "49068bc5ecbb4a19b670a0b740c999ba",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "gailv_part_5.pdf",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\gailv_part_5.pdf",
+        "size": 5698453,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "extension": ".pdf",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "d8ff77794cb7b04fa16f724ab052cb5f",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "main.py",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\main.py",
+        "size": 3037,
+        "type": "text",
+        "mime_type": "text/x-python",
+        "extension": ".py",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "02f6ea2168a9c9f1c6a67cf9931c08e7",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "README.md",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\README.md",
+        "size": 550,
+        "type": "text",
+        "mime_type": "text/markdown",
+        "extension": ".md",
+        "created_date": "2025-10-26",
+        "modified_date": "2021-01-20",
+        "accessed_date": "2025-10-26",
+        "hash": "40d49e1cf4295a93eac582295f373672",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "misc.xml",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\misc.xml",
+        "size": 284,
+        "type": "text",
+        "mime_type": "text/xml",
+        "extension": ".xml",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "c499659c25ec2d97319949d9898b2d49",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "modules.xml",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\modules.xml",
+        "size": 285,
+        "type": "text",
+        "mime_type": "text/xml",
+        "extension": ".xml",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "189e2ed0b3d7a29531c2b8d547b51c63",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "pdfsplit-main.iml",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\pdfsplit-main.iml",
+        "size": 325,
+        "type": "unknown",
+        "mime_type": "unknown",
+        "extension": ".iml",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "f1d5f0ae45c559b4979be298e4bedccd",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "workspace.xml",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\workspace.xml",
+        "size": 1973,
+        "type": "text",
+        "mime_type": "text/xml",
+        "extension": ".xml",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "29ce8710cb3b5206e78108cb1188785d",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "gailv_part_5_part_1.pdf",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\output\\gailv_part_5_part_1.pdf",
+        "size": 4556817,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "extension": ".pdf",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "cbc596de66e00d656c907b26e4ba6786",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "gailv_part_5_part_2.pdf",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\output\\gailv_part_5_part_2.pdf",
+        "size": 1141624,
+        "type": "document",
+        "mime_type": "application/pdf",
+        "extension": ".pdf",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "b7c7d316314121e89f5d91d0f5f0cafa",
+        "is_hidden": false,
+        "is_executable": true
+      },
+      {
+        "name": "profiles_settings.xml",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\inspectionProfiles\\profiles_settings.xml",
+        "size": 174,
+        "type": "text",
+        "mime_type": "text/xml",
+        "extension": ".xml",
+        "created_date": "2025-10-26",
+        "modified_date": "2025-09-12",
+        "accessed_date": "2025-10-26",
+        "hash": "05dbe611f5bdb7a801adb3f064d4bfa9",
+        "is_hidden": false,
+        "is_executable": true
+      }
+    ],
+    "directories": [
+      {
+        "name": "image",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\image",
+        "file_count": 0,
+        "directory_count": 4,
+        "is_hidden": false,
+        "created_date": "2025-07-16"
+      },
+      {
+        "name": "pdfsplit-main",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main",
+        "file_count": 0,
+        "directory_count": 1,
+        "is_hidden": false,
+        "created_date": "2025-10-26"
+      },
+      {
+        "name": "9.18大创讨论",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\image\\9.18大创讨论",
+        "file_count": 0,
+        "directory_count": 0,
+        "is_hidden": false,
+        "created_date": "2025-09-18"
+      },
+      {
+        "name": "关于一个数学题的思考",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\image\\关于一个数学题的思考",
+        "file_count": 0,
+        "directory_count": 0,
+        "is_hidden": false,
+        "created_date": "2025-09-12"
+      },
+      {
+        "name": "王嘉悦实践报告",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\image\\王嘉悦实践报告",
+        "file_count": 0,
+        "directory_count": 0,
+        "is_hidden": false,
+        "created_date": "2025-09-06"
+      },
+      {
+        "name": "英语作业",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\image\\英语作业",
+        "file_count": 0,
+        "directory_count": 0,
+        "is_hidden": false,
+        "created_date": "2025-10-18"
+      },
+      {
+        "name": "pdfsplit-main",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main",
+        "file_count": 5,
+        "directory_count": 2,
+        "is_hidden": false,
+        "created_date": "2025-10-26"
+      },
+      {
+        "name": "output",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\output",
+        "file_count": 2,
+        "directory_count": 0,
+        "is_hidden": false,
+        "created_date": "2025-10-26"
+      },
+      {
+        "name": "inspectionProfiles",
+        "path": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\inspectionProfiles",
+        "file_count": 1,
+        "directory_count": 0,
+        "is_hidden": false,
+        "created_date": "2025-10-26"
+      }
+    ],
+    "analysis_time": "2025-10-26T01:29:40.508220"
+  },
+  "organization_result": {
+    "successful_moves": [
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\10.8对ai-agent大创代码的学习.md",
+        "destination": "其他\\10.8对ai-agent大创代码的学习.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\1760752296962.png",
+        "destination": "图片\\1760752296962.png",
+        "reason": "按类型分类到图片",
+        "file_type": "image"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\3024244275-PA2-王嘉悦.zip",
+        "destination": "其他\\3024244275-PA2-王嘉悦.zip",
+        "reason": "按类型分类到其他",
+        "file_type": "application"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\7.22会议摘要.md",
+        "destination": "其他\\7.22会议摘要.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\7.22会议摘要.pdf",
+        "destination": "文档\\7.22会议摘要.pdf",
+        "reason": "按类型分类到文档",
+        "file_type": "document"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\9-12车.md",
+        "destination": "其他\\9-12车.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\9.29交流.md",
+        "destination": "其他\\9.29交流.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\9.29交流.pdf",
+        "destination": "文档\\9.29交流.pdf",
+        "reason": "按类型分类到文档",
+        "file_type": "document"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\chatbot-help.md",
+        "destination": "其他\\chatbot-help.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\chatbot-help.pdf",
+        "destination": "文档\\chatbot-help.pdf",
+        "reason": "按类型分类到文档",
+        "file_type": "document"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\chatbot.md",
+        "destination": "其他\\chatbot.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\chatbot2.md",
+        "destination": "其他\\chatbot2.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\click.gif",
+        "destination": "图片\\click.gif",
+        "reason": "按类型分类到图片",
+        "file_type": "image"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\normal1.gif",
+        "destination": "图片\\normal1.gif",
+        "reason": "按类型分类到图片",
+        "file_type": "image"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\R-C (3).jpg",
+        "destination": "图片\\R-C (3).jpg",
+        "reason": "按类型分类到图片",
+        "file_type": "image"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\week1代码分析.md",
+        "destination": "其他\\week1代码分析.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\week1学习计划.md",
+        "destination": "其他\\week1学习计划.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\上一次追钱的一点经验.md",
+        "destination": "其他\\上一次追钱的一点经验.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\作者：肖峰.md",
+        "destination": "其他\\作者：肖峰.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\国庆前任务梳理.md",
+        "destination": "其他\\国庆前任务梳理.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\学习计划表.md",
+        "destination": "其他\\学习计划表.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\微信图片_20250909140512_113_13.png",
+        "destination": "图片\\微信图片_20250909140512_113_13.png",
+        "reason": "按类型分类到图片",
+        "file_type": "image"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\微信图片_20250926122405_1034_14.png",
+        "destination": "图片\\微信图片_20250926122405_1034_14.png",
+        "reason": "按类型分类到图片",
+        "file_type": "image"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\数据结构试验1报告.md",
+        "destination": "其他\\数据结构试验1报告.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\智算”一站式“21天打卡接龙.xlsx",
+        "destination": "其他\\智算”一站式“21天打卡接龙.xlsx",
+        "reason": "按类型分类到其他",
+        "file_type": "application"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\校赛二审申报书(1).docx",
+        "destination": "其他\\校赛二审申报书(1).docx",
+        "reason": "按类型分类到其他",
+        "file_type": "application"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\第一章 大模型前置基础知识.pdf",
+        "destination": "文档\\第一章 大模型前置基础知识.pdf",
+        "reason": "按类型分类到文档",
+        "file_type": "document"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\群众的建议.md",
+        "destination": "其他\\群众的建议.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\英语作业.md",
+        "destination": "其他\\英语作业.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\英语作业.pdf",
+        "destination": "文档\\英语作业.pdf",
+        "reason": "按类型分类到文档",
+        "file_type": "document"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\购物清单.xlsx",
+        "destination": "其他\\购物清单.xlsx",
+        "reason": "按类型分类到其他",
+        "file_type": "application"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\闪粉的车.md",
+        "destination": "其他\\闪粉的车.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\gailv_part_4.pdf",
+        "destination": "文档\\gailv_part_4.pdf",
+        "reason": "按类型分类到文档",
+        "file_type": "document"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\gailv_part_5.pdf",
+        "destination": "文档\\gailv_part_5.pdf",
+        "reason": "按类型分类到文档",
+        "file_type": "document"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\main.py",
+        "destination": "其他\\main.py",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\README.md",
+        "destination": "其他\\README.md",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\misc.xml",
+        "destination": "其他\\misc.xml",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\modules.xml",
+        "destination": "其他\\modules.xml",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\pdfsplit-main.iml",
+        "destination": "未知\\pdfsplit-main.iml",
+        "reason": "按类型分类到未知",
+        "file_type": "unknown"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\workspace.xml",
+        "destination": "其他\\workspace.xml",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\output\\gailv_part_5_part_1.pdf",
+        "destination": "文档\\gailv_part_5_part_1.pdf",
+        "reason": "按类型分类到文档",
+        "file_type": "document"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\output\\gailv_part_5_part_2.pdf",
+        "destination": "文档\\gailv_part_5_part_2.pdf",
+        "reason": "按类型分类到文档",
+        "file_type": "document"
+      },
+      {
+        "source": "C:\\Users\\Lenovo\\Desktop\\casual_feelings\\pdfsplit-main\\pdfsplit-main\\.idea\\inspectionProfiles\\profiles_settings.xml",
+        "destination": "其他\\profiles_settings.xml",
+        "reason": "按类型分类到其他",
+        "file_type": "text"
+      }
+    ],
+    "failed_moves": [],
+    "created_directories": [
+      {
+        "name": "其他",
+        "path": "其他",
+        "status": "created"
+      },
+      {
+        "name": "图片",
+        "path": "图片",
+        "status": "created"
+      },
+      {
+        "name": "文档",
+        "path": "文档",
+        "status": "created"
+      },
+      {
+        "name": "未知",
+        "path": "未知",
+        "status": "created"
+      }
+    ],
+    "summary": {
+      "total_operations": 43,
+      "successful": 43,
+      "failed": 0,
+      "directories_created": 4,
+      "strategy": "by_type"
+    }
+  },
+  "report_content": "============================================================\n文件整理统计报告\n============================================================\n生成时间: 2025-10-26 01:29:49\n\n📊 基本统计信息\n------------------------------\n总文件数: 43\n总目录数: 9\n总大小: 31.97 MB\n\n📁 文件类型分布\n------------------------------\ntext: 23 个 (53.5%)\ndocument: 9 个 (20.9%)\nimage: 6 个 (14.0%)\napplication: 4 个 (9.3%)\nunknown: 1 个 (2.3%)\n\n📅 创建日期分布\n------------------------------\n2025-10-26: 43 个文件\n\n📦 大文件列表 (前10个)\n------------------------------\ngailv_part_5.pdf: 5.43 MB\n3024244275-PA2-王嘉悦.zip: 5.29 MB\ngailv_part_5_part_1.pdf: 4.35 MB\ngailv_part_4.pdf: 4.13 MB\n微信图片_20250926122405_1034_14.png: 3.39 MB\n第一章 大模型前置基础知识.pdf: 2.76 MB\nnormal1.gif: 1.65 MB\nclick.gif: 1.35 MB\ngailv_part_5_part_2.pdf: 1.09 MB\nchatbot-help.pdf: 1.03 MB\n\n🔄 整理操作结果\n------------------------------\n成功移动: 43 个文件\n失败操作: 0 个文件\n创建目录: 4 个\n\n💡 整理建议\n------------------------------\n• 文档文件较多，建议按类型或日期分类\n\n============================================================"
+}
